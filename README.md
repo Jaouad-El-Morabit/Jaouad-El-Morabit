@@ -12,9 +12,10 @@ I build end-to-end pipelines where machine learning meets biology and medicine �
 | | Project | What it shows |
 |---|---|---|
 | 🧬 | [**pipeline-pneumonia-cvd-colocalization**](https://github.com/jawadelMorabit-smi/pipeline-pneumonia-cvd-colocalization) | GWAS×eQTL colocalization pipeline (FinnGen × GTEx, R + Python). Team project: rigorous null result across 74 gene×tissue tests |
-| 🧠 | [**radiogenomics-analytics-framework**](https://github.com/jawadelMorabit-smi/radiogenomics-analytics-framework) | Predicting MGMT methylation from glioblastoma MRI — radiomics + 3D CNN (AUC 0.64 ensemble) |
+| 🏥 | [**hospital-finder-fes**](https://github.com/jawadelMorabit-smi/hospital-finder-fes) | Hospital finder for Fès region — interactive map + search with geolocation, Python + OpenStreetMap |
 | 👁️ | [**eye-cataract-detection**](https://github.com/jawadelMorabit-smi/eye-cataract-detection) | HOG+SVM vs fine-tuned YOLOv5 on cataract photographs — full comparison with executed notebooks |
 | 🎥 | [**video-object-tracking-portfolio**](https://github.com/jawadelMorabit-smi/video-object-tracking-portfolio) | 5-module journey: background subtraction → HOG/YOLO → optical flow → DeepSORT → SiamRPN++ |
+| 🏷️ | [**image-classification-tsa**](https://github.com/jawadelMorabit-smi/image-classification-tsa) | Transfer learning image classification (TFMS) — VGG19, MobileNetV2 fine-tuning, bilingual docs |
 
 ## 🧰 Toolbox
 
