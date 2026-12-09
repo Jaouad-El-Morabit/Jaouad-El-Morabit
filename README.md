@@ -1,6 +1,6 @@
 # Jaouad El Morabit 🇲🇦
 
-**Master's student in Bioinformatics & AI (BIAM)** — FSDM, Université Sidi Mohamed Ben Abdellah
+**M2 Master's student in Bioinformatics & AI (BIAM)** — FSDM, Université Sidi Mohamed Ben Abdellah
 Biomedical imaging · statistical genetics · computer vision
 
 I build end-to-end pipelines where machine learning meets biology and medicine — from GWAS summary statistics to MRI volumes to live video.
